@@ -145,8 +145,17 @@ been measured with instruments yet.
   wiring does not follow the default L, R, B, F = 8, 9, 10, 11 order.
 - **Front motor (GPIO 9) does not buzz.** The fault is not yet found. `hold 9` and the checks
   in the firmware README are the next step.
-- **Real Bluetooth link:** not working yet; the app could not find the stole. Fault-finding
-  is in progress.
+- **Real Bluetooth link:** at first the app could not find the stole. Two app bugs were found
+  and fixed (the screen kept saying "simulated" after switching, and scan errors were
+  hidden), `bleak` was added to the requirements, and the laptop's Bluetooth was switched on.
+  After that, **the app paired with the stole and its taps reached it** (owner's report,
+  22 Nov).
+- **Live stereo direction on the owner's laptop** (built-in two-mic array, `kandha-demo`
+  branch): the Audio test **showed the correct side** for a talker (owner's report, 28 Nov).
+  "Tap the zone I hear", tapping the heard side every 5 s, **worked on the real stole**
+  (owner's report, 29 Nov).
+- **Not yet re-checked:** whether the front motor (GPIO 9) has been repaired. No timing, zone
+  accuracy or battery figure has been measured on the stole with instruments.
 
 ## No transcript is saved or exported (decision 0018), 2026-11-22
 

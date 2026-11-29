@@ -8,6 +8,7 @@ Kandha v2 covers four things:
 
 | File | What it is |
 |---|---|
+| [`PROJECT_SUMMARY.md`](PROJECT_SUMMARY.md) | **Start here:** the whole project status on 29 Nov 2026, for writing the portfolio |
 | [`docs/prompts/kandha-v2.md`](../docs/prompts/kandha-v2.md) | The v2 build prompt (current) |
 | [`docs/kandha/FINAL_SUMMARY.pdf`](../docs/kandha/FINAL_SUMMARY.pdf) | Final Project Summary, 19 Nov 2026: the source of truth for behaviour and privacy |
 | [`docs/kandha/V2_DESIGN.md`](../docs/kandha/V2_DESIGN.md) | The v2 design, **approved 22 Nov 2026**; answers in §9.1 |
